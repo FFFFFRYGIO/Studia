@@ -22,7 +22,7 @@ services:
 
   postgres_db:
     container_name: postgresDB
-    image: postgres:14
+    image: postgres:19
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
