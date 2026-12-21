@@ -1,7 +1,7 @@
 version: '3.8'
 services:
   es01:
-    image: elasticsearch:9.5.3
+    image: elasticsearch:9.5.7
     container_name: es01
     restart: always
     volumes:
@@ -27,7 +27,7 @@ services:
       - elastic
 
   es02:
-    image: elasticsearch:9.5.3
+    image: elasticsearch:9.5.7
     container_name: es02
     restart: always
     volumes:
@@ -53,7 +53,7 @@ services:
       - elastic
 
   es03:
-    image: elasticsearch:9.5.3
+    image: elasticsearch:9.5.7
     container_name: es03
     restart: always
     volumes:
@@ -79,7 +79,7 @@ services:
       - elastic
 
   logstash:
-    image: logstash:9.5.3
+    image: logstash:9.5.7
     container_name: logstash
     restart: always
     volumes:
@@ -95,7 +95,7 @@ services:
       - elastic
 
   kibana:
-    image: kibana:9.5.3
+    image: kibana:9.5.7
     container_name: kibana
     restart: always
     ports:
